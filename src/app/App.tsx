@@ -166,7 +166,7 @@ export const App: React.FC = () => {
 				{tab === 'json' && <JsonPanel project={project} commit={commit} />}
 			</section>
 			<footer>
-				Faza 1: bez AI-ja. Pregled koristi isti JSON kao i render. Fotografije: arhiva Croatia Explained. Glazba: vlastita (MIDI).
+				Faza 1: bez AI-ja. Pregled koristi isti JSON kao i render. Fotografije: arhiva Croatia Explained. Glazba: vlastita (MIDI). <a href="./lab.html">Laboratorij efekata (pregled ↔ render)</a>
 			</footer>
 		</div>
 	);
